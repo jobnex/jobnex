@@ -1,0 +1,19 @@
+{
+  ".env.example": "bf4cd8db1241227810b14937aedcf8053b271f8ebbd66a95f8db2440b1b17880",
+  "types/job.ts": "aa650ba8fdd5dd9b8412150afdbe60eeeadf6ebcb9036a89dccd58459a3e0611",
+  "components/PremiumJobCard.tsx": "0312cbddc0cfdcb90429f5b7ae502020cc88f15173be02c32875c38a5799b920",
+  "lib/hooks/useMatchedJobsQuery.ts": "a837501b18c761321c24fbcb50a6ec38849f526904b850544455045f442650c8",
+  "app/(main)/job-hunt/page.tsx": "11f6b57f1d1a4d6dec13d0de1ef8df4cd5376c01ac288a0a25476d394593d89e",
+  "lib/db/job-matching.ts": "8eba2aa3315b2fc67e89a494739f9c2d56da58271f153a283cf6e1b5ff1e3fa7",
+  "app/api/jobs/matched/route.ts": "90692ff96ce79a81bb08043ecdd54c56917ee8d022bea760a7715767db78e788",
+  "types/job-match.ts": "9945ac86df2fb1ae307b56db79be429a5aa01892f88543c35b7e206aa98284ee",
+  "lib/job-match-scoring.ts": "ec55626db047bab0514ba7e4840aea64e37273071ec24d31235f17196638c337",
+  "lib/db/job-match-scores.ts": "0f2b7aa772d7b474233401e4846dc1283eb0b577ebf318134d9117f5bf8c9010",
+  "components/JobMatchScore.tsx": "2de7a8bc9845b867e1c4dbd26d4ab818884375bda2e149ed68952a87e27e4488",
+  "migrations/20261126_curated_decision_scores.sql": "3187d05dc0a18778b622513d65e82ecfc4186f40ba0d20cbd527bfd48925c517",
+  "scripts/check-decision-scoring.cjs": "28cb81ab9add669236c78c8090fc87ab50c3064e07c1e6a2ea32a9cbbba0ae2b",
+  "scripts/check-decision-cache.cjs": "a0b1b710df79ff38c635961d52716f56f500beb6890c6f0b859189798777795d",
+  "scripts/check-decision-ranking.cjs": "faddbe914e013097d7d775e4c38c55708c47ba75fc3822cf0bc468fcdebb9876",
+  "scripts/check-decision-provider.cjs": "67f19f906cac207bd6adcc7c582a31a7e53a3c7f44162abdd00a04f8f84d1fa1",
+  "docs/curated-decision-scoring.md": "ea9c84561f6394ab199f488d6d30b93fa7872eb40f48680068429ffaf58d6237"
+}

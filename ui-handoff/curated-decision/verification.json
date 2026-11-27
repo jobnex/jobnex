@@ -1,0 +1,27 @@
+{
+  "verifiedAtUtc": "2026-11-27T00:42:58.328166+00:00",
+  "baselineCommit": "3c3845dd6a5304b934f8352a7eea97237edf48f3",
+  "sourceFileCount": 17,
+  "patchSha256": "89be000893056e80ba038bd9ca705e782269bfe3d33d53efd15f11a4d795c751",
+  "checks": {
+    "baselinePatchApplyAndExactNormalizedContent": "passed",
+    "privateFileAndCredentialPatternScan": "passed",
+    "scoringContract": "passed",
+    "isolatedDatabaseCacheAndConcurrency": "passed",
+    "isolatedDatabaseRankingFiltersAnd24HourBoundary": "passed",
+    "typescript": "passed",
+    "eslint": "passed",
+    "nextWebpackProductionBuild": "passed"
+  },
+  "productionMigration": {
+    "project": "broad-base-06154424",
+    "branch": "br-plain-morning-ayf71kf3",
+    "database": "neondb",
+    "table": "public.curated_job_scores",
+    "verifiedPresent": true,
+    "indexCount": 3
+  },
+  "productionFeatureDeployment": "not deployed by this handoff",
+  "productionAuthenticatedSmokeChecks": "required after UI team deployment",
+  "testSafety": "Database checks used an isolated branch; production schema verification was read-only. No customer resume, credential or private test state is packaged."
+}

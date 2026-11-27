@@ -1,0 +1,23 @@
+{
+  "commit": "3c3845dd6a5304b934f8352a7eea97237edf48f3",
+  "root": "ui-handoff/my-app",
+  "files": {
+    ".env.example": "5a3ba8ece7cc37caa1426dca5f12720bd3680b69e60e2d0b23fa0bc07ef460ab",
+    "types/job.ts": "66428f0d0875e4423685f0861e6e280fc0aeec025715856d71ce12cfd5b46985",
+    "components/PremiumJobCard.tsx": "6703594e53133b9bd39bd33e192682efbbb9978f23a3b04fef2e6290ac27b52b",
+    "lib/hooks/useMatchedJobsQuery.ts": "657bf54a9043c5b395eeed2e08ee954a0103469aec427452ba0ba857912504e9",
+    "app/(main)/job-hunt/page.tsx": "5f60dad24362a2aba435dbc5d6b04935de819a11f0a388aef580a3e4a5903a91",
+    "lib/db/job-matching.ts": "91b13040c1d1f95fb659d92469d2f27fc4598967c6de7a06b60e1d77f32117dc",
+    "app/api/jobs/matched/route.ts": "f9116f3a4be4aff3bbeb2181abfabc72467ef13cedb5867ff4e19138ca831cfb",
+    "types/job-match.ts": null,
+    "lib/job-match-scoring.ts": null,
+    "lib/db/job-match-scores.ts": null,
+    "components/JobMatchScore.tsx": null,
+    "migrations/20261126_curated_decision_scores.sql": null,
+    "scripts/check-decision-scoring.cjs": null,
+    "scripts/check-decision-cache.cjs": null,
+    "scripts/check-decision-ranking.cjs": null,
+    "scripts/check-decision-provider.cjs": null,
+    "docs/curated-decision-scoring.md": null
+  }
+}
